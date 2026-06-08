@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtualenv
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Experiment artifacts (not for version control)
+runs/
+logs/
+out/
+*.log
+
+# Pretrained weights (download separately)
+*.pt
+*.pth
+*.onnx
+*.bin
+
+# Datasets (download separately)
+data/
+datasets/
+NWPU*/
+DIOR*/
+COCO*/
+
+# Sensitive / unreleasable
+A-H*/
+*_synthetic*/
+*_simulated*/
+
+# Local config overrides
+configs/local_*.yaml
+configs/*_local.yaml
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Coverage / profiling
+.coverage
+htmlcov/
+*.prof

@@ -1,0 +1,35 @@
+# Config for scripts/yolo_inference_viz.py
+# Aligns with Fig.10 grid: 3 rows x N samples.
+
+dataset_root: "../数据/NWPU_VHR-10"
+image_list:
+  - "001.jpg"   # TODO: replace with curated sample IDs from NWPU val split
+  - "045.jpg"
+  - "112.jpg"
+  - "278.jpg"
+  - "365.jpg"
+
+out_dir: "runs/yolo_viz"
+image_size: 640
+conf_threshold: 0.25
+iou_threshold: 0.45
+
+ckpt_fedavg_attacked: "runs/yolo_fedavg_oda/weights/best.pt"   # TODO: train then point here
+ckpt_dualshield:      "runs/yolo_dualshield_oda/weights/best.pt" # TODO: train then point here
+
+trigger_patch: "assets/oda_trigger.png"    # 32x32 patch
+trigger_pos: [40, 40]                      # top-left insertion
+
+class_names:
+  - airplane
+  - ship
+  - storage-tank
+  - baseball-diamond
+  - tennis-court
+  - basketball-court
+  - ground-track-field
+  - harbor
+  - bridge
+  - vehicle
+
+device: "cuda"

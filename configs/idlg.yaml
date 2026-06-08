@@ -1,0 +1,21 @@
+# Config for scripts/idlg_run.py
+# Fig.7 grid: 5 samples x 4 epsilon levels = 20 reconstructions.
+# image_size kept at 32 for L-BFGS tractability on CPU (matches iDLG/DLG protocol).
+
+dataset_root: "/Volumes/拓展盘/论文编写/期刊论文/计算机领域/计算机视觉/双盾联邦目标检测：异构边缘网络中的后门防御与自适应差分隐私联合机制/数据/NWPU VHR-10 dataset"
+out_dir: "runs/idlg"
+image_size: 32
+num_samples: 5
+eps_list: [100.0, 8.0, 4.0, 1.0]
+delta: 1.0e-5
+clip_norm: 1.0
+sigma_map:
+  100.0: 0.0
+  8.0:   5.0e-7
+  4.0:   3.0e-6
+  1.0:   1.0e-5
+iters: 1500
+lr: 0.1
+tv_weight: 0.0
+device: "cpu"
+seed: 42

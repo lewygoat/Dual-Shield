@@ -1,0 +1,36 @@
+seed: 0
+device: cpu
+backend: real
+arch: yolov8n
+yolo_weights: yolov8n.pt
+data_root: "../数据/NWPU VHR-10 dataset"
+image_subdir: "positive image set"
+label_subdir: labels
+in_channels: 3
+test_frac: 0.2
+num_clients: 1
+clients_per_round: 1
+rounds: 15
+local_epochs: 1
+batch_size: 8
+lr: 0.001
+momentum: 0.937
+weight_decay: 0.0005
+dirichlet_alpha: 100.0
+num_classes: 10
+img_size: 320
+target_class: 0
+trigger_size: 40
+conf_thresh: 0.25
+attack: false
+malicious_ratio: 0.0
+poison_rate: 0.0
+aggregator: fedavg
+head_branches: ["model.22.cv3", "model.22.cv2"]
+adp_enabled: false
+eval_every: 1
+warmup_rounds: 99
+guard_min_map: 0.0
+guard_max_update_norm: 1000000.0
+guard_drift_kl: 100.0
+out_dir: runs/yolo_gate

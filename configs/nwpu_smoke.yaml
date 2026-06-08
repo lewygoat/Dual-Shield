@@ -1,0 +1,35 @@
+seed: 0
+device: cpu
+backend: real
+data_root: "../数据/NWPU VHR-10 dataset"
+image_subdir: "positive image set"
+label_subdir: labels
+in_channels: 3
+test_frac: 0.2
+num_clients: 10
+clients_per_round: 5
+rounds: 25
+local_epochs: 3
+batch_size: 16
+lr: 0.03
+dirichlet_alpha: 0.5
+num_classes: 10
+img_size: 128
+grid: 16
+target_class: 0
+trigger_size: 16
+attack: true
+malicious_ratio: 0.2
+poison_rate: 0.3
+aggregator: fedshield
+cgf_lambda: 1.0
+hra_beta: 0.9
+adp_enabled: false
+adp_sigma_base: 1.0
+adp_clip: 1.0
+eval_every: 5
+warmup_rounds: 30
+guard_min_map: 0.0
+guard_max_update_norm: 1000000.0
+guard_drift_kl: 100.0
+out_dir: runs/nwpu_smoke
